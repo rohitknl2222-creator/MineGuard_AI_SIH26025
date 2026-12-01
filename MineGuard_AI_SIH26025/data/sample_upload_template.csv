@@ -1,0 +1,3 @@
+timestamp,sensor_id,displacement_mm,latitude,longitude,groundwater_level_m,temperature_c
+2026-01-01 00:00:00,SENSOR-01,2.1,23.75,86.4,120.5,28.0
+2026-01-01 01:00:00,SENSOR-01,2.2,23.75,86.4,120.4,28.1

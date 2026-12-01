@@ -1,0 +1,9 @@
+Metric,Value
+Fixed displacement threshold (native units),0.02
+Early-warning matching window (days),90.0
+Total threshold events,4.0
+Detected events,1.0
+Detection rate (%),25.0
+Average lead time (days),156.0
+False alarm episodes,9.0
+False alarms per month,0.17
